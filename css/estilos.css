@@ -96,7 +96,11 @@ section+section{margin-top:36px}
 .fiscal img{width:66px;height:90px}
 .creditos{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;max-width:1100px;margin:0 auto;padding:14px 0 16px;border-top:1px solid rgba(255,255,255,.2);color:#b4bfcc;font:14px/22px "Open Sans",Arial,sans-serif}
 .creditos a{font-weight:700;text-decoration:none}
+.creditos p:last-child{font-weight:700}
+.creditos p:last-child a{font-weight:400}
 @media (max-width:1140px){.creditos{margin:0 20px}}
+
+@media (min-width:901px){.pie-contacto{position:relative;left:40px}}
 
 /* WhatsApp flotante */
 .flotante{position:fixed;right:48px;bottom:22px;z-index:9;width:66px;height:66px;border-radius:50%;box-shadow:0 6px 18px rgba(0,35,75,.35);transition:transform .2s ease}
