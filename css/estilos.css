@@ -100,7 +100,7 @@ section+section{margin-top:36px}
 .creditos p:last-child a{font-weight:400}
 @media (max-width:1140px){.creditos{margin:0 20px}}
 
-@media (min-width:901px){.pie-contacto{position:relative;left:120px}}
+@media (min-width:901px){.pie-contacto{position:relative;left:180px}}
 @media (min-width:960px){.creditos{flex-direction:row;justify-content:center;gap:28px}}
 @media (min-width:960px) and (max-width:1345px){.creditos{padding-bottom:32px}}
 
