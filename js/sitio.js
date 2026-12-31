@@ -31,6 +31,13 @@ if (carrusel) {
 // Formulario: abre el correo del visitante con el mensaje ya escrito
 const formulario = document.querySelector('#formulario');
 if (formulario) {
+  // El nombre no acepta números
+  const nombre = formulario.elements.Nombre;
+  nombre.addEventListener('input', () => {
+    const limpio = nombre.value.replace(/[0-9]/g, '');
+    if (limpio !== nombre.value) nombre.value = limpio;
+  });
+
   formulario.addEventListener('submit', (e) => {
     e.preventDefault();
     const datos = new FormData(formulario);
