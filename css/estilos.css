@@ -64,16 +64,35 @@ h1{margin-bottom:24px;font-size:clamp(32px,8.4vw,60px);line-height:1.17;font-wei
 .carrusel .siguiente::before{transform:rotate(135deg)}
 
 /* Contacto */
-.contacto{display:grid;grid-template-columns:minmax(0,520px) minmax(0,280px);justify-content:space-between;gap:40px;max-width:1040px;margin:0 auto}
-.campo{display:grid;grid-template-columns:80px minmax(0,1fr);align-items:center;margin-bottom:5px}
-.campo i{color:#c0392b;font-style:normal}
-.campo input,.campo textarea{width:100%;padding:6px 12px;border:1px solid #ccc;border-radius:0;background:#fff;color:#333;font:16px/20px Arial,Helvetica,sans-serif}
-.campo textarea{height:264px;resize:vertical}
-.enviar{display:block;margin-left:auto;padding:6px 12px;border:1px solid #ccc;background:#fff;color:#333;font:14px/20px Arial,Helvetica,sans-serif;cursor:pointer}
-.datos{align-self:center}
-.dato{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;min-height:114px;margin-bottom:30px;padding:8px 6px;border:5px solid #c8cdd2;border-radius:8px;background:rgba(235,235,235,.8);color:#464646;font-size:20px;font-weight:700;text-align:center;text-decoration:none}
-.dato:last-child{margin-bottom:0}
-.dato svg{width:42px;height:42px;fill:#000}
+.contacto{display:grid;grid-template-columns:minmax(0,1fr) 340px;align-items:center;gap:32px;margin-top:12px}
+.formulario{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding:36px 32px 32px;border:1px solid rgba(255,175,115,.35);border-radius:18px;color:#fff;box-shadow:0 18px 40px rgba(0,35,75,.28);
+  background:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/28px 28px,radial-gradient(circle at 100% 0,#00509e 0,transparent 55%),var(--azul)}
+.formulario::before{content:"";position:absolute;top:-1px;left:32px;width:90px;height:3px;border-radius:3px;background:var(--naranja);box-shadow:0 0 14px var(--naranja)}
+.ancho{grid-column:1/-1}
+.campo{position:relative;display:block}
+.campo span{display:block;margin-bottom:8px;color:#ffd2aa;font:700 14px/18px Jura,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.campo i{color:var(--naranja);font-style:normal}
+.campo-icono{position:absolute;left:14px;top:39px;width:20px;height:20px;fill:none;stroke:#8fa9c6;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none;transition:stroke .2s ease}
+.campo input,.campo textarea{display:block;width:100%;min-height:48px;padding:12px 14px 12px 44px;border:1px solid rgba(255,255,255,.28);border-radius:10px;background:rgba(0,20,45,.55);color:#fff;font:16px/22px "Open Sans",Arial,sans-serif;transition:border-color .2s ease,box-shadow .2s ease}
+.campo textarea{min-height:160px;resize:vertical}
+.campo ::placeholder{color:#a5b6ca;opacity:1}
+.campo input:hover,.campo textarea:hover{border-color:rgba(255,255,255,.5)}
+.campo input:focus,.campo textarea:focus{outline:0;border-color:var(--naranja);box-shadow:0 0 0 3px rgba(255,175,115,.28)}
+.campo:focus-within .campo-icono{stroke:var(--naranja)}
+.campo input:-webkit-autofill{-webkit-text-fill-color:#fff;box-shadow:0 0 0 60px #001c3c inset}
+.formulario-pie{display:flex;align-items:center;justify-content:space-between;gap:16px 24px}
+.formulario-pie p{color:#b9c7d8;font:14px/20px "Open Sans",Arial,sans-serif}
+.enviar{display:inline-flex;flex:none;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 28px;border:0;border-radius:10px;background:var(--naranja);color:var(--azul);font:700 17px/20px Jura,Arial,sans-serif;letter-spacing:.04em;cursor:pointer;transition:background .2s ease,box-shadow .2s ease,transform .2s ease}
+.enviar:hover{background:#ffc396;box-shadow:0 0 22px rgba(255,175,115,.55);transform:translateY(-2px)}
+.enviar:focus-visible{outline:3px solid #fff}
+.enviar-icono{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.datos{display:grid;gap:20px}
+.dato{display:flex;align-items:center;gap:16px;padding:22px 20px;border:1px solid #f0d9c2;border-radius:14px;background:#fff;box-shadow:0 4px 14px rgba(0,35,75,.08);color:var(--azul);font-size:17px;line-height:24px;text-decoration:none}
+.dato .icono{flex:none;width:52px;height:52px;margin:0;padding:13px}
+.dato span{min-width:0;overflow-wrap:anywhere}
+.dato b{display:block;color:#4a5b70;font:700 13px/18px Jura,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+a.dato{transition:transform .2s ease,box-shadow .2s ease}
+a.dato:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,35,75,.18)}
 
 /* Quienes somos */
 .quienes{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px;max-width:1160px;margin:0 auto}
@@ -114,6 +133,13 @@ h1{margin-bottom:24px;font-size:clamp(32px,8.4vw,60px);line-height:1.17;font-wei
 /* Espacio en el pie para que el botón no tape los créditos */
 @media (max-width:760px){.creditos{padding:14px 0 88px}}
 
+@media (max-width:1000px){.contacto{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){
+  .formulario{grid-template-columns:minmax(0,1fr);padding:30px 18px 22px}
+  .formulario-pie{flex-direction:column;align-items:stretch}
+  .dato{gap:12px;padding:18px 14px;font-size:16px}
+}
+
 /* Tablet y celular */
 @media (max-width:900px){
   .encabezado{min-height:0;padding:10px 16px}
@@ -131,8 +157,6 @@ h1{margin-bottom:24px;font-size:clamp(32px,8.4vw,60px);line-height:1.17;font-wei
   .menu li ul a{padding-left:40px;font-weight:400}
 }
 @media (max-width:760px){
-  .contacto{grid-template-columns:minmax(0,1fr)}
-  .datos{align-self:auto}
   .quienes{grid-template-columns:minmax(0,1fr);justify-items:center}
   .columnas{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
   .redes{justify-self:center}
@@ -140,6 +164,5 @@ h1{margin-bottom:24px;font-size:clamp(32px,8.4vw,60px);line-height:1.17;font-wei
 }
 @media (max-width:480px){
   .cards .card,.cards.cuatro .card{flex-basis:100%}
-  .campo{grid-template-columns:minmax(0,1fr);gap:4px;margin-bottom:12px}
 }
-@media (prefers-reduced-motion:reduce){.con-link{transition:none}.carrusel img{transition:none}}
+@media (prefers-reduced-motion:reduce){.enviar,a.dato{transition:none}.con-link{transition:none}.carrusel img{transition:none}}

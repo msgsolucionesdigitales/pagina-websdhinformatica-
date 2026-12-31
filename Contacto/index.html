@@ -7,7 +7,7 @@
   <meta name="description" content="Contacto">
   <link rel="canonical" href="https://www.sdhinformatica.com.ar/Contacto/">
   <link rel="icon" type="image/png" href="https://www.sdhinformatica.com.ar/gallery/favicons/favicon.png">
-  <link rel="stylesheet" href="../css/estilos.css?v=14">
+  <link rel="stylesheet" href="../css/estilos.css?v=15">
   <script src="../js/sitio.js?v=4" defer></script>
 </head>
 <body>
@@ -42,18 +42,21 @@
     <div class="contenido">
       <h1>Contacto</h1>
       <div class="contacto">
-        <form id="formulario" action="mailto:sdh@sdhinformatica.com.ar" method="post" enctype="text/plain">
-          <label class="campo"><span>Nombre <i>*</i></span><input type="text" name="Nombre" autocomplete="name" pattern="[^0-9]*[A-Za-zÀ-ÿ][^0-9]*" title="Escribí tu nombre sin números" required></label>
-          <label class="campo"><span>E-mail</span><input type="email" name="E-mail"></label>
-          <label class="campo"><span>Dirección</span><input type="text" name="Dirección"></label>
-          <label class="campo"><span>Whatsapp</span><input type="tel" name="Whatsapp"></label>
-          <label class="campo"><span>Mensaje <i>*</i></span><textarea name="Mensaje" required></textarea></label>
-          <button class="enviar" type="submit">Enviar</button>
+        <form id="formulario" class="formulario" action="mailto:sdh@sdhinformatica.com.ar" method="post" enctype="text/plain">
+          <label class="campo"><span>Nombre <i>*</i></span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg><input type="text" autocomplete="name" pattern="[^0-9]*[A-Za-zÀ-ÿ][^0-9]*" title="Escribí tu nombre sin números" name="Nombre" placeholder="Ej.: Juan Pérez" required></label>
+          <label class="campo"><span>E-mail</span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></svg><input type="email" autocomplete="email" name="E-mail" placeholder="Ej.: juan@correo.com"></label>
+          <label class="campo"><span>Whatsapp</span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg><input type="tel" autocomplete="tel" name="Whatsapp" placeholder="Ej.: 341 555-0000"></label>
+          <label class="campo"><span>Dirección</span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg><input type="text" autocomplete="street-address" name="Dirección" placeholder="Ej.: San Martín 1234, Rosario"></label>
+          <label class="campo ancho"><span>Mensaje <i>*</i></span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /></svg><textarea name="Mensaje" rows="6" placeholder="Contanos qué necesitás: el equipo, el problema o el servicio que buscás" required></textarea></label>
+          <div class="formulario-pie ancho">
+            <p>Al enviar se abre tu correo con el mensaje ya escrito.</p>
+            <button class="enviar" type="submit">Enviar<svg class="enviar-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /><path d="M20.7 3.3 9.34 14.66" /></svg></button>
+          </div>
         </form>
         <div class="datos">
-          <a class="dato" href="tel:+543415807641"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.4 0 .8-.2 1z"/></svg>+54 341 580-7641</a>
-          <a class="dato" href="mailto:sdh@sdhinformatica.com.ar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm16 4V6l-8 5-8-5v2l8 5z"/></svg>sdh@sdhinformatica.com.ar</a>
-          <div class="dato"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.250 7 13 7 13s7-7.750 7-13a7 7 0 0 0-7-7zm0 9.500a2.500 2.500 0 1 1 0-5 2.500 2.500 0 0 1 0 5z"/></svg>Rosario, Santa Fe, Argentina</div>
+          <a class="dato" href="tel:+543415807641"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg><span><b>Teléfono</b>+54 341 580-7641</span></a>
+          <a class="dato" href="mailto:sdh@sdhinformatica.com.ar"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></svg><span><b>E-mail</b>sdh@sdhinformatica.com.ar</span></a>
+          <div class="dato"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg><span><b>Ubicación</b>Rosario, Santa Fe, Argentina</span></div>
         </div>
       </div>
     </div>
