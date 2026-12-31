@@ -7,7 +7,7 @@
   <meta name="description" content="SDH Servicios en Informática | Servicio Técnico y Electricidad en Rosario">
   <link rel="canonical" href="https://www.sdhinformatica.com.ar/">
   <link rel="icon" type="image/png" href="https://www.sdhinformatica.com.ar/gallery/favicons/favicon.png">
-  <link rel="stylesheet" href="css/estilos.css?v=12">
+  <link rel="stylesheet" href="css/estilos.css?v=13">
   <script src="js/sitio.js?v=4" defer></script>
 </head>
 <body>
@@ -45,34 +45,38 @@
     <button class="anterior" type="button" aria-label="Imagen anterior"></button>
     <button class="siguiente" type="button" aria-label="Imagen siguiente"></button>
   </div>
-  <main>
-    <div class="contenido inicio">
+  <main class="patron">
+    <div class="contenido">
       <h1>Nuestros servicios</h1>
       <div class="intro">
-        <p>En <strong><em>SDH Servicios en Informática</em></strong> entendemos lo importante que es la tecnología en el día a día. Ya sea para empresas u hogares, ofrecemos soluciones confiables y eficientes en Rosario y alrededores para que toda tu infraestructura funcione a la perfección.</p>
-        <p>Si tenés un problema o buscás optimizar tus equipos, redes o instalaciones, no dudes en contactarnos.</p>
+        <p>Soluciones confiables en tecnología para empresas y hogares de Rosario y alrededores.</p>
       </div>
-      <div class="tarjetas">
-        <div class="tarjeta">
-          <a href="Mantenimiento-de-PCs/" tabindex="-1" aria-hidden="true"><img src="https://www.sdhinformatica.com.ar/gallery_gen/f69e2307bb265066dce8967f8330f1f2_178x178_0x0_178x179_crop.png" width="80" height="80" alt=""></a>
-          <div><h2><a href="Mantenimiento-de-PCs/">Mantenimiento</a></h2><p>Servicio técnico y mantenimiento informático. Abonos. Mantenimiento correctivo y preventivo de computadoras y servidores.</p></div>
-        </div>
-        <div class="tarjeta">
-          <a href="Redes-y-WIFI/" tabindex="-1" aria-hidden="true"><img src="https://www.sdhinformatica.com.ar/gallery_gen/bae1d82e4b6dd9a28ae43aa07138a064_178x178_fit.png" width="80" height="80" alt=""></a>
-          <div><h2><a href="Redes-y-WIFI/">Instalación de redes</a></h2><p>Obras de cableado red. Gestión de proyectos. Instalación y configuración de routers Wi-Fi.</p></div>
-        </div>
-        <div class="tarjeta">
-          <img src="https://www.sdhinformatica.com.ar/gallery_gen/24e75fd2f9b6cb13ec5ddc9625491916_178x178_fit.png" width="80" height="80" alt="">
-          <div><h2>Seguridad informática</h2><p>Ciberseguridad, configuración de VPN, IDS, IPS y firewalls. Análisis completo.</p></div>
-        </div>
-        <div class="tarjeta">
-          <a href="Cámaras-de-Seguridad/" tabindex="-1" aria-hidden="true"><img src="https://www.sdhinformatica.com.ar/gallery_gen/f1b2560a30099dc2ab36171710452fcf_178x178_fit.png" width="80" height="80" alt=""></a>
-          <div><h2><a href="Cámaras-de-Seguridad/">Cámaras de seguridad</a></h2><p>Instalaciones CCTV. Cámaras IP. Configuraciones NVR y DVR. Grandes instalaciones.</p></div>
-        </div>
-        <div class="tarjeta">
-          <img src="https://www.sdhinformatica.com.ar/gallery_gen/baaf5f232491cbfaaa541df4e337e7ae_178x178_0x0_179x178_crop.png" width="80" height="80" alt="">
-          <div><h2>Asesoramiento en tecnología</h2><p>Dispositivos móviles, rastreo y configuración. Aplicaciones MDM, acceso remoto.</p></div>
-        </div>
+      <div class="cards">
+        <article class="card con-link">
+          <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17v4" /><path d="m14.305 7.53.923-.382" /><path d="m15.228 4.852-.923-.383" /><path d="m16.852 3.228-.383-.924" /><path d="m16.852 8.772-.383.923" /><path d="m19.148 3.228.383-.924" /><path d="m19.53 9.696-.382-.924" /><path d="m20.772 4.852.924-.383" /><path d="m20.772 7.148.924.383" /><path d="M22 13v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7" /><path d="M8 21h8" /><circle cx="18" cy="6" r="3" /></svg>
+          <h2><a href="Mantenimiento-de-PCs/">Mantenimiento</a></h2>
+          <p>Servicio técnico y abonos para computadoras y servidores.</p>
+        </article>
+        <article class="card con-link">
+          <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1" /><rect x="2" y="16" width="6" height="6" rx="1" /><rect x="9" y="2" width="6" height="6" rx="1" /><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" /><path d="M12 12V8" /></svg>
+          <h2><a href="Redes-y-WIFI/">Instalación de redes</a></h2>
+          <p>Cableado de red e instalación de routers Wi-Fi.</p>
+        </article>
+        <article class="card">
+          <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>
+          <h2>Seguridad informática</h2>
+          <p>VPN, IDS, IPS y firewalls. Análisis completo.</p>
+        </article>
+        <article class="card con-link">
+          <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.75 12h3.632a1 1 0 0 1 .894 1.447l-2.034 4.069a1 1 0 0 1-1.708.134l-2.124-2.97" /><path d="M17.106 9.053a1 1 0 0 1 .447 1.341l-3.106 6.211a1 1 0 0 1-1.342.447L3.61 12.3a2.92 2.92 0 0 1-1.3-3.91L3.69 5.6a2.92 2.92 0 0 1 3.92-1.3z" /><path d="M2 19h3.76a2 2 0 0 0 1.8-1.1L9 15" /><path d="M2 21v-4" /><path d="M7 9h.01" /></svg>
+          <h2><a href="Cámaras-de-Seguridad/">Cámaras de seguridad</a></h2>
+          <p>CCTV y cámaras IP. Configuración de NVR y DVR.</p>
+        </article>
+        <article class="card">
+          <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" /><path d="M12 18h.01" /></svg>
+          <h2>Asesoramiento en tecnología</h2>
+          <p>Dispositivos móviles, aplicaciones MDM y acceso remoto.</p>
+        </article>
       </div>
     </div>
   </main>
