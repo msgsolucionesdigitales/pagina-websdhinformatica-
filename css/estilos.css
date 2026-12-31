@@ -79,8 +79,8 @@ section+section{margin-top:36px}
 .dato svg{width:42px;height:42px;fill:#000}
 
 /* Quienes somos */
-.quienes{display:grid;grid-template-columns:218px minmax(0,1fr);gap:20px;max-width:1160px;margin:0 auto}
-.quienes img{width:218px;height:218px}
+.quienes{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px;max-width:1160px;margin:0 auto}
+.quienes img{width:260px;height:260px;clip-path:circle(49.5%)}
 
 /* Pie */
 .pie{flex:none;background:var(--azul);color:#fff}
