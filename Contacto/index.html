@@ -7,8 +7,8 @@
   <meta name="description" content="Contacto">
   <link rel="canonical" href="https://www.sdhinformatica.com.ar/Contacto/">
   <link rel="icon" type="image/png" href="https://www.sdhinformatica.com.ar/gallery/favicons/favicon.png">
-  <link rel="stylesheet" href="../css/estilos.css?v=15">
-  <script src="../js/sitio.js?v=4" defer></script>
+  <link rel="stylesheet" href="../css/estilos.css?v=16">
+  <script src="../js/sitio.js?v=16" defer></script>
 </head>
 <body>
   <header class="encabezado">
@@ -39,15 +39,19 @@
     </nav>
   </header>
   <main>
-    <div class="contenido">
+    <div class="portada">
       <h1>Contacto</h1>
-      <div class="contacto">
+      <div class="intro">
+        <p>Contanos qué necesitás y coordinamos.</p>
+      </div>
+    </div>
+    <div class="contenido"><div class="contacto">
         <form id="formulario" class="formulario" action="mailto:sdh@sdhinformatica.com.ar" method="post" enctype="text/plain">
-          <label class="campo"><span>Nombre <i>*</i></span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg><input type="text" autocomplete="name" pattern="[^0-9]*[A-Za-zÀ-ÿ][^0-9]*" title="Escribí tu nombre sin números" name="Nombre" placeholder="Ej.: Juan Pérez" required></label>
-          <label class="campo"><span>E-mail</span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></svg><input type="email" autocomplete="email" name="E-mail" placeholder="Ej.: juan@correo.com"></label>
-          <label class="campo"><span>Whatsapp</span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg><input type="tel" autocomplete="tel" name="Whatsapp" placeholder="Ej.: 341 555-0000"></label>
-          <label class="campo"><span>Dirección</span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg><input type="text" autocomplete="street-address" name="Dirección" placeholder="Ej.: San Martín 1234, Rosario"></label>
-          <label class="campo ancho"><span>Mensaje <i>*</i></span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /></svg><textarea name="Mensaje" rows="6" placeholder="Contanos qué necesitás: el equipo, el problema o el servicio que buscás" required></textarea></label>
+          <label class="campo"><span>Nombre <i>*</i></span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg><input type="text" autocomplete="name" maxlength="80" name="Nombre" placeholder="Ej.: Juan Pérez" required><small class="error" aria-live="polite"></small></label>
+          <label class="campo"><span>E-mail</span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></svg><input type="email" autocomplete="email" name="E-mail" placeholder="Ej.: juan@correo.com"><small class="error" aria-live="polite"></small></label>
+          <label class="campo"><span>Whatsapp</span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg><input type="tel" inputmode="tel" autocomplete="tel" maxlength="20" name="Whatsapp" placeholder="Ej.: 341 555-0000"><small class="error" aria-live="polite"></small></label>
+          <label class="campo"><span>Dirección</span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg><input type="text" autocomplete="street-address" name="Dirección" placeholder="Ej.: San Martín 1234, Rosario"><small class="error" aria-live="polite"></small></label>
+          <label class="campo ancho"><span>Mensaje <i>*</i></span><svg class="campo-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /></svg><textarea name="Mensaje" rows="6" placeholder="Contanos qué necesitás: el equipo, el problema o el servicio que buscás" required></textarea><small class="error" aria-live="polite"></small></label>
           <div class="formulario-pie ancho">
             <p>Al enviar se abre tu correo con el mensaje ya escrito.</p>
             <button class="enviar" type="submit">Enviar<svg class="enviar-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /><path d="M20.7 3.3 9.34 14.66" /></svg></button>
