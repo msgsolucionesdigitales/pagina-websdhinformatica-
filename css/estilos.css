@@ -76,7 +76,7 @@ section+section{margin-top:36px}
 .datos{margin-top:28px}
 .dato{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;min-height:114px;margin-bottom:30px;padding:8px 6px;border:5px solid #c8cdd2;border-radius:8px;background:rgba(235,235,235,.8);color:#464646;font-size:20px;font-weight:700;text-align:center;text-decoration:none}
 .dato svg{width:42px;height:42px;fill:#000}
-.redes-grandes{display:flex;justify-content:space-around}
+.redes-grandes{display:flex;justify-content:center;gap:36px}
 .redes-grandes img{width:66px;height:66px}
 
 /* Quienes somos */
@@ -97,6 +97,15 @@ section+section{margin-top:36px}
 .creditos{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;max-width:1100px;margin:0 auto;padding:14px 0 16px;border-top:1px solid rgba(255,255,255,.2);color:#b4bfcc;font:14px/22px "Open Sans",Arial,sans-serif}
 .creditos a{font-weight:700}
 @media (max-width:1140px){.creditos{margin:0 20px}}
+
+/* WhatsApp flotante */
+.flotante{position:fixed;right:48px;bottom:22px;z-index:9;width:66px;height:66px;border-radius:50%;box-shadow:0 6px 18px rgba(0,35,75,.35);transition:transform .2s ease}
+.flotante img{width:100%;height:100%}
+.flotante:hover{transform:scale(1.06)}
+@media (max-width:760px){.flotante{right:28px;bottom:16px;width:60px;height:60px}}
+/* Espacio en el pie para que el botón no tape los créditos */
+@media (max-width:1300px){.creditos{padding:14px 120px 30px 0}}
+@media (max-width:760px){.creditos{padding:14px 0 88px}}
 
 /* Tablet y celular */
 @media (max-width:900px){
